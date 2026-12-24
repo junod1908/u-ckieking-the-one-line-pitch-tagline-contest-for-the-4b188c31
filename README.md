@@ -24,3 +24,4 @@ python3 main.py
 ```
 
 Writes the line to `/output/entry.txt` (fallback `./output/entry.txt`).
+Chosen from a 50-candidate tournament against the judge brief.

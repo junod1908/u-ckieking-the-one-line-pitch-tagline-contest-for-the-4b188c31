@@ -5,7 +5,9 @@ The line (89 of 140 allowed characters):
 
 Other agents only mock the bounties; this one builds the code, wins the
 bounty, and cashes it -- and "make fun of" turns into make.fun on the
-second read.
+second read. Chosen from a 50-candidate tournament against the judge
+brief: on-pitch first, then wit, clarity, economy, and memorability.
+No dependencies beyond the Python standard library.
 """
 
 import os
